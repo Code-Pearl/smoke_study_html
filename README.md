@@ -1,2 +1,1 @@
-[image]{!smoke.png}
-[!smoke.png]{!smoke.png}
+![image](smoke.png)
